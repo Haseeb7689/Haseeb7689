@@ -274,8 +274,4 @@ console.log("Ready to turn your ideas into reality! 🚀");
   
   <sub>💙 **From [Haseeb Ur Rehman](https://github.com/Haseeb7689)** • Made with passion in Islamabad, Pakistan</sub>
   
-  <br><br>
-  
-  <i>"The best way to predict the future is to create it." - Peter Drucker</i>
-  
 </div>
